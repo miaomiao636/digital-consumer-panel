@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字用户库"
+  short_description: "在对话里比较产品或包装图片，查看五百个模拟画像的选择与改进建议"
+  default_prompt: "用 $digital-consumer-panel 比较我发的几款包装，给出 500 个数字画像的选择和每款的改进建议。"
